@@ -1,26 +1,26 @@
 # CURRENT_PROOF
 
-- generated_at_utc: 2026-05-28T22:14:34.734390+00:00
-- commit_hash: 129f05d1a4dacd44f5e51ee3a75e572a0ce01c33
-- alpha_gate_status: PASS
-- alpha_gate_passed: true
+- generated_at_utc: 2026-05-30T21:47:45.719448+00:00
+- commit_hash: 8d5491bfeca5994d40286a674dafd09af91c0994
+- alpha_gate_status: BLOCKED
+- alpha_gate_passed: false
 - release_gate_check_count: 52
 - docker_available: true
 - postgis_proof_result: PASS
 - egress_proxy_proof_result: PASS
 - demo_proof_result: PASS
 - proof_freshness_result: PASS
-- archive_validation_result: PASS
-- proof_input_tree_hash: 013df95c541da8bbbbf3803e457e66c070c36857459c7128d4c31daf34e5beb3
+- archive_validation_result: FAIL
+- proof_input_tree_hash: ac0cc453aa2c00ab39b49fb07678d7632155e878a508c091b835be817bc06270
 - proof_input_file_count: 1109
 - egress_proxy_proof_log: artifacts/proof/current/egress_proxy_proof.log
 - demo_proof_log: artifacts/proof/current/demo_proof.log
 
 ## Runtime Metadata
 
-- gate_runner_python_version: 3.11.7
+- gate_runner_python_version: 3.12.9
 - gate_runner_python_executable: [REDACTED_LOCAL_PATH]/backend/.venv/bin/python
-- backend_test_python_version: 3.11.7
+- backend_test_python_version: 3.12.9
 - backend_test_python_executable: [REDACTED_LOCAL_PATH]/backend/.venv/bin/python
 - backend_required_python: >=3.11
 - node_version: v20.20.2
@@ -46,7 +46,7 @@
 - Dedicated egress proxy proof passed in the current release gate.
 - Dedicated synthetic demo proof passed in the current release gate.
 - Proof freshness passed against the stored proof-input file list and tree hash.
-- Archive validation passed against the final distributable archive shape.
+- Archive validation has not yet been recorded for this run.
 - archive_validation_log: artifacts/proof/current/archive_validation.log
 - archive_validation_supported_shapes:
   - JUDGE-main/
@@ -70,6 +70,12 @@
 - CanLII staging proof: PASS
 - mutation fail-closed coverage: PASS
 - Alembic migrations: 72
+
+## Failed Checks
+
+- backend_pytest
+- archive_validation
+- required_proof_logs
 
 ## Egress Proxy Coverage
 

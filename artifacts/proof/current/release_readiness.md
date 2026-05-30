@@ -1,12 +1,12 @@
 # RELEASE_READINESS
 
-- generated_at_utc: 2026-05-28T22:14:34.734390+00:00
-- overall_status: alpha-proof-pass
+- generated_at_utc: 2026-05-30T21:47:45.719448+00:00
+- overall_status: blocked
 - production_ready: false
-- release_recommendation: alpha-proof-pass
-- archive_hash: 129f05d1a4dacd44f5e51ee3a75e572a0ce01c33
+- release_recommendation: blocked
+- archive_hash: 8d5491bfeca5994d40286a674dafd09af91c0994
 - platform: macOS-26.2-arm64-arm-64bit
-- python_version: 3.11.7
+- python_version: 3.12.9
 - node_version: v20.20.2
 - npm_version: 10.8.2
 
@@ -24,49 +24,49 @@
 | check_compose_auth_defaults | PASS | 0 | artifacts/proof/current/check_compose_auth_defaults.log | ce53c858a818dccbbd3685948e8ce1414dddb23714d77e259787b0ce79eceac9 |
 | backend_compile | PASS | 0 | artifacts/proof/current/backend_compile.log | ff048fbcb05f4b23e858a813501477214166d826b765b8ca1f6bba526c2b6e9c |
 | backend_import | PASS | 0 | artifacts/proof/current/backend_import.log | ef52f5f83bdd965c041c65e22c0119895113e37a9faf0f73842e4ad73fbec2db |
-| backend_pytest_collect | PASS | 0 | artifacts/proof/current/backend_pytest_collect.log | c394f497805136475e74825d787f6881f0d039e660b27078aeb2bd6f214d9e16 |
+| backend_pytest_collect | PASS | 0 | artifacts/proof/current/backend_pytest_collect.log | 5842687e458a484a25c55dc1c2ef06de5fa2b7624d2f8a15140b22c51632cc10 |
 | runtime_smoke | PASS | 0 | artifacts/proof/current/runtime_smoke.log | 561261d657b5b6b5bd99f9db4f716948b8a6188d16238c6259018c5ac421a7f3 |
-| backend_pytest | PASS | 0 | artifacts/proof/current/backend_pytest.log | 31156bae45541cfe28e4dc1da7c500bc6cadc9ffb8ecdb742c8596112122f106 |
+| backend_pytest | FAIL | 1 | artifacts/proof/current/backend_pytest.log | a50d4a5be459e2dc9fb6a66f8109ede4c098f83f3a0497fa17387b27d9de818e |
 | check_migrations | PASS | 0 | artifacts/proof/current/check_migrations.log | b1a31ef1e482457fd1c47ac213cc98d199e78f8051acc81264a305cf629b66bf |
-| docker_runtime_preflight | PASS | 0 | artifacts/proof/current/docker_runtime_preflight.log | eab66fc4cb32d397c132fa9b200d20fecec69d2d8bca45891643a55d545383dd |
-| docker_smoke | PASS | 0 | artifacts/proof/current/docker_smoke.log | 709986316d7b530260f0f01386700bac0db94f43a69aae3bb26c4fa4ad189aee |
-| postgis_proof | PASS | 0 | artifacts/proof/current/postgis_proof.log | a70455475550544796848fd68baf906f9ba88b301c8476cfc98436edf139b0ab |
-| egress_proxy_proof | PASS | 0 | artifacts/proof/current/egress_proxy_proof.log | 7c39c37a2040cf6c222d43b65dd1a119b31943dd4698d89097441c07c9b5ddeb |
+| docker_runtime_preflight | PASS | 0 | artifacts/proof/current/docker_runtime_preflight.log | d96ca27b7a2dda7df82780a399ae8b612cf8188c8d6e900407159d6dd4566603 |
+| docker_smoke | PASS | 0 | artifacts/proof/current/docker_smoke.log | e958329ad87d09c721bf4c35f6eb28e906eb4bf0def80d0906fcdf821e00ff2d |
+| postgis_proof | PASS | 0 | artifacts/proof/current/postgis_proof.log | e130ad426318b0d74453823d24e468d5565c4be9fd0038f330d03a9600417cb0 |
+| egress_proxy_proof | PASS | 0 | artifacts/proof/current/egress_proxy_proof.log | 45e6ab3502899ad696ea018a05451b7596113aca7ff92fce9e3a62d67a073b70 |
 | demo_proof | PASS | 0 | artifacts/proof/current/demo_proof.log | 5de510ce42797df8e127acf38025711918f2b55854ecaf8f51d8c3d81e29026e |
 | validate_sources | PASS | 0 | artifacts/proof/current/validate_sources.log | 4d734d90bf04c25a04d4752d5067c94dc51e963876cfc4f61bbf698de63c27ba |
 | check_yaml_duplicate_keys | PASS | 0 | artifacts/proof/current/check_yaml_duplicate_keys.log | 88b52b46f87e415fc01b849aececd79f567ac8ea21f09f1d891a37eca7ddb06d |
-| verify_source_registry | PASS | 0 | artifacts/proof/current/verify_source_registry.log | 4a544bcc2cf3dad50cb1d3354b09f3bc8405ec3026721095f2b37a125fd3b66a |
+| verify_source_registry | PASS | 0 | artifacts/proof/current/verify_source_registry.log | 819ea95331861ee1945c3c46fbbe9b27ec72b9fd05905b6032c06b78018ac00a |
 | source_registry_status | PASS | 0 | artifacts/proof/current/source_registry_status.log | a627028cae8dc77fd1985e05a14c9eb33197aebcd2791d1824866799fe8c86be |
 | check_source_registry_docs | PASS | 0 | artifacts/proof/current/check_source_registry_docs.log | fe1b62e3c0b1bc448549dfe49a124455c9c01b1813f6d4e8effac96e238d35fe |
 | prepare_proof_db | PASS | 0 | artifacts/proof/current/prepare_proof_db.log | ef6779db88eeffa32551cb68ca12147f76837d1ef139b9e8d67f668940f260d5 |
 | verify_evidence_store | PASS | 0 | artifacts/proof/current/verify_evidence_store.log | 7b693f37394b451d76dd236d9668d34a5e48b67f48dee151954763083deca20f |
-| verify_audit_chain | PASS | 0 | artifacts/proof/current/verify_audit_chain.log | c3b4723bea5f86d0d614e535b2f190e9539c51496d2c442e965fc63df7f6dfe8 |
-| auth_mutation_route_coverage | PASS | 0 | artifacts/proof/current/auth_mutation_route_coverage.log | f4c61c0ac8f55c6c9a2d6c593731bf5f8c4a6c5bebbe514284fd4f899818f9e0 |
-| mutation_fail_closed_coverage | PASS | 0 | artifacts/proof/current/mutation_fail_closed_coverage.log | 006ba2e6e18954ad086677bc060e3290380048985a443818578f6ef51ed1b21b |
+| verify_audit_chain | PASS | 0 | artifacts/proof/current/verify_audit_chain.log | cd28f94cb0db6c37fc43644c1cc419d2ea1021209588699488c2cc25e99b9347 |
+| auth_mutation_route_coverage | PASS | 0 | artifacts/proof/current/auth_mutation_route_coverage.log | 0f3f0885e9d5a21719e536134147f47b877980947025ad6f90d47fa188599545 |
+| mutation_fail_closed_coverage | PASS | 0 | artifacts/proof/current/mutation_fail_closed_coverage.log | 557095e305231ccf4d481600a0f48ecd8249d8ee222b310fac1bf6b6a04a564f |
 | check_node_policy | PASS | 0 | artifacts/proof/current/check_node_policy.log | 7e85e2b7b48ea296e185ce24b37be147a91c5b0724af8f687c91aa19d5856fce |
 | frontend_node_gate | PASS | 0 | artifacts/proof/current/frontend_node_gate.log | 79c45e2f36695f8f728fccd4a155f367fe9dd7f76d137710ca4b5c8898dfbe45 |
-| frontend_install | PASS | 0 | artifacts/proof/current/frontend_install.log | c4dac0a24fad8190de5ce0b860d9783f84943947a7803923d06eeaef8cbcc6a8 |
+| frontend_install | PASS | 0 | artifacts/proof/current/frontend_install.log | 438d2ebe86be1a39d098689c8fe8bc28e77cf2f79595eb65461934a034c77ed5 |
 | frontend_lint | PASS | 0 | artifacts/proof/current/frontend_lint.log | 9d79910829d5abcf1161f85f3d57cc9c745d1edd5734a88fee634c9913b368e8 |
 | frontend_typecheck | PASS | 0 | artifacts/proof/current/frontend_typecheck.log | 701338e1389ab6284419cba533b353099f6b47658b930e128a8627a7a2d6d6e7 |
-| frontend_contracts | PASS | 0 | artifacts/proof/current/frontend_contracts.log | b211e990183200b17e6c804083d8ceb5e52108fff77cb989407ac30f3148e6fd |
-| frontend_build | PASS | 0 | artifacts/proof/current/frontend_build.log | 39798d23c4446d3d60b08cb30d3115a9baeeeded0f0434dddee9a487463644b0 |
+| frontend_contracts | PASS | 0 | artifacts/proof/current/frontend_contracts.log | d9f08a9f6cf80c18fcff48393ae8fe34c856f6b7dfba6b759429e952cd7db41f |
+| frontend_build | PASS | 0 | artifacts/proof/current/frontend_build.log | f5c0fd9e7b5105d1d4b9366169b4026967eb4b0ffee1343822ef7be2c71cd4ea |
 | check_api_contracts | PASS | 0 | artifacts/proof/current/check_api_contracts.log | f6750f8d64797a660c9122c245fa0ae38eb689dd8023b7fef1d0481e4ab86216 |
 | frontend_backend_route_contract | PASS | 0 | artifacts/proof/current/frontend_backend_route_contract.log | f3563209ec0dcbcbf599836f73236926eee160235914e0fe0e660e945c9042a0 |
 | repo_generated_files | PASS | 0 | artifacts/proof/current/repo_generated_files.log | 1f136c767a6ec6bd6d527af249dd34271e19a2e1287eedd33fd8364bb9384137 |
 | check_npm_audit_triage | PASS | 0 | artifacts/proof/current/check_npm_audit_triage.log | c9bab79018cc60539b4fa5a6d6b6e291f3138327e6689b409cb60d8087b54092 |
 | map_route_check | PASS | 0 | artifacts/proof/current/map_route_check.log | 3f2c0fb18144134952224494bc6690cde35213914ff5880a8eed0b5ca519e30f |
-| public_api_boundary | PASS | 0 | artifacts/proof/current/public_api_boundary.log | 7701c76f00560f09778e475b122471eb6422839c33344d761def9cbb8b5e7ad6 |
+| public_api_boundary | PASS | 0 | artifacts/proof/current/public_api_boundary.log | c97761eec003b8285b062d0efd7b4f19f6264efe930984430b24d4efdc029027 |
 | canlii_staging_proof | PASS | 0 | artifacts/proof/current/canlii_staging_proof.log | d7c9393bb589559678b644f26519944ef1a69f81a771fdbd5fce0282bb665ab5 |
-| proof_freshness | PASS | 0 | artifacts/proof/current/proof_freshness.log | d79428e6cf4ebaa6bf1d3301045be9a00c2c94d7fb9539afa957893766aafb2c |
+| proof_freshness | PASS | 0 | artifacts/proof/current/proof_freshness.log | 913a8f607eed4c2bf207966eced8227d8158de341fd55d41eba4ad442f4840ed |
 | single_proof_authority | PASS | 0 | artifacts/proof/current/single_proof_authority.log | 67de9d9d555d8a633cccb3b3fd168f55f5975ed306de95965f06666949cc4337 |
-| release_readiness_generation | PASS | 0 | artifacts/proof/current/release_readiness.md | f6c4ab9bd23978f1bf9af2b78a0ca4dc75188e5596aba8563bd6c2104cf352a4 |
-| proof_consistency_pytest | PASS | 0 | artifacts/proof/current/proof_consistency_pytest.log | dce821e26b65efde885da85ddc85e756e7332d437815e8f90fbe1933be0c87b8 |
-| archive_validation | PASS | 0 | artifacts/proof/current/archive_validation.log | fd8c8d63e8a671e7879c33170cd5e51ca2f6058e1b53c352868824a06ec21a6c |
-| required_proof_logs | PASS | 0 | artifacts/proof/current/required_proof_logs.log | 545cb58a6f811600a22cd2843d2f16bca426298564052ebf72e65c4c158e82f3 |
+| release_readiness_generation | PASS | 0 | artifacts/proof/current/release_readiness.md | 49f813992f9810fc72a3dcaaa4d8217033074e31050037088a5021facff8b9c5 |
+| proof_consistency_pytest | PASS | 0 | artifacts/proof/current/proof_consistency_pytest.log | a03737009f32291fbf4572cd68115a23f4a2fc279c89c3d718266fe95f5f8855 |
+| archive_validation | FAIL | 1 | artifacts/proof/current/archive_validation.log | b0238bd2a3f8d8947dc2d3e3b927eeb8cb07e8761e5f55667a5a57ce029ea669 |
+| required_proof_logs | FAIL | 1 | artifacts/proof/current/required_proof_logs.log | 91856ce29633b638342aa82457f7b60af6783048ea5b7b4d4d5cebbc0562e4b9 |
 | check_proof_manifest | PASS | 0 | artifacts/proof/current/check_proof_manifest.log | 02a5c925c7261eb8bd964a91c6442c19d3346172c9561eeed5476fc616df93d9 |
 | check_no_local_paths_in_release_proof | PASS | 0 | artifacts/proof/current/check_no_local_paths_in_release_proof.log | 7ab4d071c63ecc123622b94a78dda4a32381a788cc2f318f840fe2f9e799c8e4 |
 | check_proof_consistency | PASS | 0 | artifacts/proof/current/check_proof_consistency.log | 0a6ed516987c56172c896b5e5e4bae178cd6f9a2b53df2aa17bb118215f63a28 |
-| release_gate | PASS | 0 | artifacts/proof/current/release_gate.log | 012c13b49b149d6371b89413e0eab62de2385590ec4c033c888a49965cdf4da8 |
+| release_gate | PASS | 0 | artifacts/proof/current/release_gate.log | 31df274bbea19088dd1066d91f9b0abbb61cb73473c32207c502a2ef65264b6a |
 
 ## Optional Proof Gates
 
@@ -76,11 +76,13 @@
 
 ## Remaining Blockers
 
-- none
+- backend_pytest
+- archive_validation
+- required_proof_logs
 
 ## Stale Or Misreported Claims
 
-- none
+- readiness is blocked due to failed/missing required proof evidence
 
 ## Next Repair Action
 
